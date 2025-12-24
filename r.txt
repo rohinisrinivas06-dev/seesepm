@@ -1,2 +1,5 @@
 push
+read text 
+modify text
+exit code
 
